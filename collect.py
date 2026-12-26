@@ -1,5 +1,6 @@
 """Build a read-only feed from two official Beijing public notice listings."""
 from datetime import date, datetime, timedelta, timezone
+import institutions
 from html import unescape
 from html.parser import HTMLParser
 import json
@@ -171,10 +172,30 @@ def build(previous, reader=fetch):
             'partial':any(not s['count'] for s in statuses), 'items':merged[:30]}
 
 
+def refresh(previous):
+    result = build(previous.get('items', []))
+    old = previous.get('institutions')
+    try:
+        section = institutions.collect(old)
+        if not section.get('items'):
+            raise ValueError('No public institution notices')
+        result.update(institutions=section, institutionsPartial=False)
+    except (OSError, ValueError, RuntimeError, LookupError) as exc:
+        if not old:
+            raise
+        result.update(institutions=old, institutionsPartial=True)
+        print('::warning::Institution source unavailable, kept its previous date:', type(exc).__name__)
+    return result
+
+
 if __name__ == '__main__':
-    old = json.loads(FEED.read_text(encoding='utf-8'))['items'] if FEED.exists() else []
-    result = build(old)
+    old = json.loads(FEED.read_text(encoding='utf-8')) if FEED.exists() else {}
+    result = refresh(old)
     temp = FEED.with_suffix('.new')
-    temp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    body = json.dumps(result,ensure_ascii=False,indent=2)+'\n'
+    if len(body.encode('utf-8'))>95000:
+        raise ValueError('Feed exceeds relay limit')
+    temp.write_text(body,encoding='utf-8')
     temp.replace(FEED)
-    print(result['checkedAt'], 'records:', len(result['items']), 'sources:', result['sources'])
+    print(result['checkedAt'], 'civil service:', len(result['items']), 'sources:', result['sources'])
+    print('public institutions:', len(result['institutions']['items']), 'updated:', result['institutions']['updated'])
