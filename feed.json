@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-26T21:33:16+08:00",
+  "updated": "2026-12-26",
+  "sources": [
+    {
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/",
+      "count": 9
+    },
+    {
+      "url": "https://rsj.beijing.gov.cn/ywsite/bjpta/xwzx/zytz/index.html",
+      "count": 8
+    }
+  ],
+  "partial": false,
+  "items": [
+    {
+      "title": "北京市各级机关2027年度考试录用公务员公告",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202611/t20261109_4938196.html",
+      "date": "2026-11-09",
+      "tag": "招考公告",
+      "summary": ""
+    },
+    {
+      "title": "北京市各级机关2026年度补充录用公务员公告",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202605/t20260508_4641288.html",
+      "date": "2026-05-07",
+      "tag": "补录",
+      "summary": ""
+    },
+    {
+      "title": "中共北京市委城市副中心工作委员会、北京城市副中心管理委员会2026年度考试录用公务员面试公告",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202601/t20260122_4455477.html",
+      "date": "2026-01-21",
+      "tag": "面试",
+      "summary": ""
+    },
+    {
+      "title": "北京市委研究室2026年度考试录用公务员面试公告",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202601/t20260120_4449839.html",
+      "date": "2026-01-20",
+      "tag": "面试",
+      "summary": ""
+    },
+    {
+      "title": "北京市各级机关2026年度考试录用公务员调剂职位表",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202601/t20260112_4422239.html",
+      "date": "2026-01-12",
+      "tag": "调剂",
+      "summary": ""
+    },
+    {
+      "title": "北京市各级机关2026年度考试录用公务员笔试合格分数线",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202601/t20260105_4400092.html",
+      "date": "2026-01-05",
+      "tag": "成绩",
+      "summary": ""
+    },
+    {
+      "title": "关于北京市各级机关2026年度考试录用公务员资格复审、调剂和面试有关事项的通知",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202601/t20260105_4400098.html",
+      "date": "2026-01-05",
+      "tag": "调剂",
+      "summary": ""
+    },
+    {
+      "title": "北京市各级机关2026年度考试录用公务员公告",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202511/t20251110_4267508.html",
+      "date": "2025-11-10",
+      "tag": "招考公告",
+      "summary": ""
+    },
+    {
+      "title": "北京市公安局2026年度面向社会招录人民警察公告",
+      "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202511/t20251111_4272377.html",
+      "date": "2025-11-10",
+      "tag": "招考公告",
+      "summary": ""
+    },
+    {
+      "title": "北京市各级机关2025年度考试录用公务员调剂职位表",
+      "url": "https://rsj.beijing.gov.cn/ywsite/bjpta/xwzx/zytz/202501/P020250115418375118466.xls",
+      "date": "2025-01-15",
+      "tag": "调剂",
+      "summary": ""
+    },
+    {
+      "title": "北京市各级机关2025年度考试录用公务员笔试合格分数线",
+      "url": "https://www.bjdj.gov.cn/article/3000200588.html",
+      "date": "2025-01-08",
+      "tag": "成绩",
+      "summary": ""
+    },
+    {
+      "title": "关于北京市各级机关2025年度考试录用公务员资格复审、调剂和面试有关事项的通知",
+      "url": "https://www.bjdj.gov.cn/article/3000200587.html",
+      "date": "2025-01-08",
+      "tag": "调剂",
+      "summary": ""
+    },
+    {
+      "title": "北京市各级机关2025年度考试录用公务员公告",
+      "url": "https://www.bjdj.gov.cn/article/3000199569.html",
+      "date": "2024-11-12",
+      "tag": "招考公告",
+      "summary": ""
+    }
+  ]
+}
