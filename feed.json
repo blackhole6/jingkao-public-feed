@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T04:33:02+08:00",
+  "checkedAt": "2026-12-29T15:51:40+08:00",
   "updated": "2026-12-29",
   "sources": [
     {
@@ -109,6 +109,76 @@
   "institutions": {
     "updated": "2026-12-29",
     "items": [
+      {
+        "title": "首都医科大学附属北京朝阳医院石景山医院2027年公开招聘公告（第一次）",
+        "date": "2026-12-29",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025694.html",
+        "start": "2027-01-04 09:00",
+        "end": "2027-01-10 16:00",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261229420899596700.xlsx",
+        "summary": "公开招聘公告。编制待核。报名截止2027-01-10 16:00（北京时间）。"
+      },
+      {
+        "title": "首都医科大学附属北京天坛医院面向2027年应届毕业生（含博士后出站人员）公开招聘公告（第一批）",
+        "date": "2026-12-29",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025707.html",
+        "start": "",
+        "end": "2027-01-15",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261229426319875886.xlsx",
+        "summary": "公开招聘公告。编制待核。报名截止2027-01-15（北京时间）。"
+      },
+      {
+        "title": "首都医科大学附属北京佑安医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+        "date": "2026-12-29",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025834.html",
+        "start": "",
+        "end": "",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261229483123807550.xlsx",
+        "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
+      },
+      {
+        "title": "首都儿科研究所、首都医科大学附属首都儿童医学中心面向2027年出站博士后公开招聘公告",
+        "date": "2026-12-29",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025576.html",
+        "start": "",
+        "end": "2027-01-11",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261229398067894404.xlsx",
+        "summary": "公开招聘公告。编制待核。报名截止2027-01-11（北京时间）。"
+      },
+      {
+        "title": "石景山区教育系统事业单位面向应届博士毕业生公开招聘公告",
+        "date": "2026-12-29",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025651.html",
+        "start": "2027-01-05 09:00",
+        "end": "2027-01-11 17:00",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261229410906994035.xlsx",
+        "summary": "公开招聘公告。编制待核。报名截止2027-01-11 17:00（北京时间）。"
+      },
+      {
+        "title": "北京市顺义区卫生健康委员会所属事业单位2026年公开招聘医学定向生公告",
+        "date": "2026-12-29",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025605.html",
+        "start": "",
+        "end": "",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261229403884946345.xlsx",
+        "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
+      },
+      {
+        "title": "北京市密云区卫生健康委员会关于公开招聘事业单位工作人员的公告",
+        "date": "2026-12-29",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025539.html",
+        "start": "",
+        "end": "2027-01-08 17:00",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261229389334801447.xlsx",
+        "summary": "公开招聘公告。编制待核。报名截止2027-01-08 17:00（北京时间）。"
+      },
       {
         "title": "北京肿瘤医院面向2027年应届毕业生（含社会人员）公开招聘工作人员公告",
         "date": "2026-12-25",
@@ -278,76 +348,6 @@
         "staffing": "编制待核",
         "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261214605790044955.xlsx",
         "summary": "公开招聘公告。编制待核。报名截止2026-12-23（北京时间）。"
-      },
-      {
-        "title": "首都医科大学附属北京安贞医院2027年第一批面向应届毕业生（含社会人员）公开招聘公告",
-        "date": "2026-12-11",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261211_4984061.html",
-        "start": "",
-        "end": "2026-12-23 17:00",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261211502538502557.xlsx",
-        "summary": "公开招聘公告。编制待核。报名截止2026-12-23 17:00（北京时间）。"
-      },
-      {
-        "title": "首都医科大学附属北京佑安医院2026年肝病与肿瘤介入治疗中心（二病区）学科带头人公开招聘公告",
-        "date": "2026-12-11",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261211_4984083.html",
-        "start": "",
-        "end": "",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261211507350389067.xlsx",
-        "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
-      },
-      {
-        "title": "首都医科大学脑重大疾病研究中心（北京脑重大疾病研究院）2026年度公开招聘公告（第三批）",
-        "date": "2026-12-11",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261211_4984130.html",
-        "start": "",
-        "end": "2026-12-31",
-        "staffing": "明确事业编",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261211513747116376.xlsx",
-        "summary": "公开招聘公告。明确事业编。报名截止2026-12-31（北京时间）。"
-      },
-      {
-        "title": "首都医科大学附属北京朝阳医院面向2027年应届毕业生（含社会人员）公开招聘公告",
-        "date": "2026-12-09",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978389.html",
-        "start": "",
-        "end": "2026-12-18",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261209399200733673.xlsx",
-        "summary": "公开招聘公告。编制待核。报名截止2026-12-18（北京时间）。"
-      },
-      {
-        "title": "首都医科大学附属北京安定医院面向2027年应届毕业生（含社会人员）公开招聘公告",
-        "date": "2026-12-09",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978465.html",
-        "start": "",
-        "end": "2026-12-18",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261209410932185000.xlsx",
-        "summary": "公开招聘公告。编制待核。报名截止2026-12-18（北京时间）。"
-      },
-      {
-        "title": "北京清华长庚医院面向2027年应届毕业生（含社会人员）第一批公开招聘公告",
-        "date": "2026-12-09",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978422.html",
-        "start": "",
-        "end": "",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261209404298905636.xlsx",
-        "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
-      },
-      {
-        "title": "首都医科大学附属北京友谊医院面向2027年应届毕业生（含社会人员）公开招聘公告 （第一批）",
-        "date": "2026-12-08",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261208_4976302.html",
-        "start": "",
-        "end": "",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261208545564300693.xlsx",
-        "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
       }
     ]
   },
