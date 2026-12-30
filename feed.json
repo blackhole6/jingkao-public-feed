@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T15:33:26+08:00",
-  "updated": "2026-12-30",
+  "checkedAt": "2026-12-31T01:25:49+08:00",
+  "updated": "2026-12-31",
   "sources": [
     {
       "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/",
@@ -107,7 +107,7 @@
     }
   ],
   "institutions": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
       {
         "title": "首都医科大学附属北京同仁医院面向2027年应届毕业生（含社会人员）公开招聘公告",
@@ -118,6 +118,16 @@
         "staffing": "编制待核",
         "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261230412902395062.xlsx",
         "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
+      },
+      {
+        "title": "北京老舍文学院公开招聘专业作家的公告",
+        "date": "2026-12-30",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5029266.html",
+        "start": "",
+        "end": "2027-02-01",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261230602107569954.xlsx",
+        "summary": "公开招聘公告。编制待核。报名截止2027-02-01（北京时间）。"
       },
       {
         "title": "北京老年医院面向2027年应届毕业生公开招聘公告",
@@ -338,16 +348,6 @@
         "staffing": "编制待核",
         "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261217345802198409.xlsx",
         "summary": "公开招聘公告。编制待核。报名截止2027-01-08（北京时间）。"
-      },
-      {
-        "title": "北京市中医药研究所面向2027年度应届毕业生（含社会人员）公开招聘公告",
-        "date": "2026-12-16",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261216_4995475.html",
-        "start": "",
-        "end": "2026-12-29",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261216361893327774.xlsx",
-        "summary": "公开招聘公告。编制待核。报名截止2026-12-29（北京时间）。"
       }
     ]
   },
