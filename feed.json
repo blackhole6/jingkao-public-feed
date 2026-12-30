@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T01:39:59+08:00",
+  "checkedAt": "2026-12-30T15:33:26+08:00",
   "updated": "2026-12-30",
   "sources": [
     {
@@ -109,6 +109,26 @@
   "institutions": {
     "updated": "2026-12-30",
     "items": [
+      {
+        "title": "首都医科大学附属北京同仁医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+        "date": "2026-12-30",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5028452.html",
+        "start": "",
+        "end": "",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261230412902395062.xlsx",
+        "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
+      },
+      {
+        "title": "北京老年医院面向2027年应届毕业生公开招聘公告",
+        "date": "2026-12-30",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5028033.html",
+        "start": "",
+        "end": "",
+        "staffing": "编制待核",
+        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261230350229755956.xlsx",
+        "summary": "公开招聘公告。编制待核。报名日期请核对官方公告及岗位附件。"
+      },
       {
         "title": "首都医科大学附属北京朝阳医院石景山医院2027年公开招聘公告（第一次）",
         "date": "2026-12-29",
@@ -328,26 +348,6 @@
         "staffing": "编制待核",
         "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261216361893327774.xlsx",
         "summary": "公开招聘公告。编制待核。报名截止2026-12-29（北京时间）。"
-      },
-      {
-        "title": "首都医科大学附属北京中医医院面向2027年度应届毕业生（含社会人员）公开招聘公告",
-        "date": "2026-12-14",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4989950.html",
-        "start": "",
-        "end": "2026-12-27",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261214396460326564.xlsx",
-        "summary": "公开招聘公告。编制待核。报名截止2026-12-27（北京时间）。"
-      },
-      {
-        "title": "北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员公告",
-        "date": "2026-12-14",
-        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4990846.html",
-        "start": "2026-12-17",
-        "end": "2026-12-23",
-        "staffing": "编制待核",
-        "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261214605790044955.xlsx",
-        "summary": "公开招聘公告。编制待核。报名截止2026-12-23（北京时间）。"
       }
     ]
   },
